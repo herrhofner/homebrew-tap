@@ -1,8 +1,8 @@
 class Reroll < Formula
   desc "Menu bar app that shows your public IP and gets a new one via UPnP"
   homepage "https://github.com/herrhofner/reroll"
-  url "https://github.com/herrhofner/reroll/archive/refs/tags/v1.0.tar.gz"
-  sha256 "35f3d20b93a295bc3045b951264af5708cdd066435f5e9aa703e525a3cb379f9"
+  url "https://github.com/herrhofner/reroll/archive/refs/tags/v1.1.tar.gz"
+  sha256 "304942af529c96a21bc67861aca18957c1fb59f75a2cb3539ccb45545ddce7e3"
   license "MIT"
 
   depends_on macos: :sonoma
